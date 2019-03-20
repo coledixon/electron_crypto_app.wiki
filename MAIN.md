@@ -29,3 +29,7 @@
 * Load current US ($) value of BitCoin from CryptoCompare API
 * Set the value at which the user wants to be alerted
 * Open subscreen (_Notification value window_) from Main window process
+
+#### This is what the base application looks like after following tutorial
+
+![base app](https://github.com/coledixon/electron_crypto_app/blob/master/wiki%20images/base.png)
