@@ -16,7 +16,13 @@
 
 ![notification](https://github.com/coledixon/electron_crypto_app/blob/master/wiki%20images/notify.PNG)
 
+* HotKey toggle Chrome DevTools from application (_or dropdown menu_)
+
+![dev tools](https://github.com/coledixon/electron_crypto_app/blob/master/wiki%20images/devTools.png)
+
+
 ------
+
 
 ### Base functionality (_from tutorial_):
 * Application layout / design (_main window / subscreen_)
